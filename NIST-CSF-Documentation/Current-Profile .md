@@ -34,6 +34,29 @@ Ikigai will formally document cybersecurity objectives, assign responsible owner
 
 **Target status:** Mostly implemented
 
+
+### Roles, responsibilities, and authorities
+
+**Current state:**
+
+Ikigai has identified several teams involved in cybersecurity, including Engineering, IT Operations, Human Resources, Finance, Legal or Privacy, Vendor Management, and GRC. However, responsibilities and decision-making authority are not yet fully documented in a formal cybersecurity responsibility matrix.
+
+**Current status:** Partially implemented
+
+**Target state:**
+
+Ikigai will maintain a formal responsibility matrix defining who owns cybersecurity risks, controls, systems, privacy decisions, vendor reviews, incident response, evidence collection, and risk acceptance. Responsibilities will be reviewed when employees change roles, new systems are introduced, or the organisation changes its structure.
+
+**Target status:** Mostly implemented
+
+**Related platform roles:**
+
+- GRC Analyst
+- Control Owner
+- Reviewer/Approver
+- Administrator
+- Read-only Auditor
+
 ### Cybersecurity risk management
 
 **Current state:**
