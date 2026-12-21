@@ -84,3 +84,27 @@ Ikigai has very low tolerance for risks involving unauthorized access to student
 Ikigai will formally define risk-acceptance criteria, escalation thresholds, approval authorities, and review frequencies. Risk tolerance will be reconsidered when the organisation launches a new feature, introduces an AI system, changes a critical vendor, experiences an incident, or faces a regulatory change.
 
 **Target status:** Mostly implemented
+
+### Policy
+
+**Current state:**
+
+Ikigai has drafted security-related policies and procedures covering access control, secure development, vulnerability management, backups, vendors, awareness training, and incident management. However, the policies are not yet managed through a complete lifecycle with formal approval, version control, communication, periodic review, and acknowledgement records.
+
+**Current status:** Partially implemented
+
+**Target state:**
+
+Ikigai will maintain an approved cybersecurity policy framework. Each policy will have an owner, version, approval authority, effective date, review date, communication record, and change history. Policies will be reviewed at least annually and after major incidents, regulatory changes, new technologies, or significant business changes.
+
+**Target status:** Mostly implemented
+
+**Related documentation:**
+
+- Access Control and Least Privilege
+- Secure Development and Change Management
+- Vulnerability and Patch Management
+- Backup and Recovery
+- Supplier Security and Third-Party Risk Management
+- Information-Security Awareness, Education and Training
+- Information-Security Incident Management
