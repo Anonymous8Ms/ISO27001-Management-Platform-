@@ -144,7 +144,7 @@ Ikigai’s management will review cybersecurity risks, control performance, inci
 - GRC Metrics
 
 
-###Govern 
+### Govern 
 
 **Current state:**
 
