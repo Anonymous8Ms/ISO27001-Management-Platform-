@@ -108,3 +108,37 @@ Ikigai will maintain an approved cybersecurity policy framework. Each policy wil
 - Supplier Security and Third-Party Risk Management
 - Information-Security Awareness, Education and Training
 - Information-Security Incident Management
+
+
+### Oversight
+
+**Current state:**
+
+Management receives information about major cybersecurity risks through the risk register and approval workflow. However, regular management reporting, cybersecurity performance metrics, control-effectiveness reviews, and formal follow-up of overdue actions are not yet fully established.
+
+**Current status:** Partially implemented
+
+**Target state:**
+
+Ikigai’s management will review cybersecurity risks, control performance, incidents, overdue actions, vendor issues, and relevant metrics at defined intervals. Management will approve significant risk decisions, review exceptions, and confirm that corrective actions are completed or formally accepted.
+
+**Target status:** Mostly implemented
+
+**Planned cybersecurity metrics:**
+
+- Number of critical and high risks
+- Overdue risk-treatment actions
+- Vulnerabilities past their target date
+- Access reviews completed on time
+- Security-training completion rate
+- Vendor reviews completed
+- Incidents by severity
+- Backup-restoration test results
+
+**Related platform areas:**
+
+- Dashboard
+- Risk Register
+- Reviews and Approvals
+- Audit History
+- GRC Metrics
