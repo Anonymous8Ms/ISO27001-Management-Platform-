@@ -142,3 +142,45 @@ Ikigai’s management will review cybersecurity risks, control performance, inci
 - Reviews and Approvals
 - Audit History
 - GRC Metrics
+
+
+###Govern 
+
+**Current state:**
+
+Ikigai has identified its dependence on cloud, payment, authentication, communication, and other technology vendors. Vendor risks are documented in the supplier-security control and risk register. However, vendor classification, pre-onboarding assessments, contractual security requirements, continuous monitoring, and exit planning are not yet fully implemented.
+
+**Current status :** Partially Implemented
+
+**Targeted State:**
+
+Ikigai will maintain a vendor register that classifies suppliers according to data access and business impact. Before onboarding, vendors will undergo security and privacy due diligence. Contracts will define security responsibilities, breach notification, sub-vendor management, evidence rights, data deletion, and service continuity. Vendors will be reviewed periodically and after major incidents or service changes.
+
+**Targeted status :** Mostly Implemented 
+
+**Vendor categories:**
+
+- Critical vendor
+- High-risk vendor
+- Low-risk vendor
+
+**Required vendor activities:**
+
+- Maintain a vendor register
+- Classify vendors by risk
+- Perform pre-onboarding security and privacy due diligence
+- Include cybersecurity requirements in vendor contracts
+- Review vendor security evidence
+- Monitor incidents, outages, and sub-vendor changes
+- Review vendors periodically
+- Define data return and secure deletion requirements
+- Maintain exit and service-continuity plans
+
+**Related documentation:**
+
+- Supplier Security and Third-Party Risk Management control
+- Vendor risk register
+- Vendor review records
+- Vendor contracts and data-processing agreements
+- Vendor incident and remediation records
+
